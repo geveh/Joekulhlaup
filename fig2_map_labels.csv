@@ -1,0 +1,19 @@
+map,label,lon,lat,angle,type,spaced
+NWN America (Alaska),Alaska Range,-150.3,63.3,25,mountain,TRUE
+NWN America (Alaska),Chugach Mts.,-146.6,61.85,30,mountain,TRUE
+NWN America (Alaska),Saint Elias Mountains,-140.5,61.35,-12,mountain,TRUE
+NWN America (Alaska),Coast Mountains,-133.0,58.9,-35,mountain,TRUE
+NWN America (Alaska),Gulf of Alaska,-144.5,59.3,0,sea,TRUE
+NWN America (Alaska),Canada,-138.5,63.4,0,country,TRUE
+NWN America (Alaska),United States of America,-145.5,62.8,0,country,TRUE
+High Mountain Asia,Karakoram,75.6,35.6,-60,mountain,TRUE
+High Mountain Asia,Kunlun Shan,80.3,36.1,-15,mountain,TRUE
+High Mountain Asia,Tibetan Plateau,84.8,34.6,0,mountain,TRUE
+High Mountain Asia,Pakistan,74.0,35.15,0,country,TRUE
+High Mountain Asia,China,78.4,35.0,0,country,TRUE
+High Mountain Asia,India,77.4,34.1,0,country,TRUE
+Europe (Scandinavia),Norwegian Sea,6.3,65.9,0,sea,TRUE
+Europe (Scandinavia),Norway,9.6,63.4,0,country,TRUE
+Europe (Scandinavia),Sweden,12.4,64.3,0,country,FALSE
+S America (Patagonia),Chile,-72.9,-47.6,0,country,TRUE
+Europe (Alps),Switzerland,8.3,46.35,0,country,FALSE
